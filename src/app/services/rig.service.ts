@@ -15,32 +15,32 @@ export class RigService {
   rigOn() {
     // console.log('Rig service on', environment.solarURL + '/api/rig/on');
     return this.http.get<string>(
-      'http://' + environment.solarHost + '/api/rig/on'
+      'http://' + environment.solarHost + '/rig/on'
     );
   }
 
   rigOff() {
     // console.log('Rig service off', environment.solarURL + '/api/rig/off');
     return this.http.get<string>(
-      'http://' + environment.solarHost + '/api/rig/off'
+      'http://' + environment.solarHost + '/rig/off'
     );
   }
 
   mumbleOn() {
     return this.http.get<string>(
-      'http://' + environment.solarHost + '/api/mumble/on'
+      'http://' + environment.solarHost + '/mumble/on'
     );
   }
 
   mumbleOff() {
     return this.http.get<string>(
-      'http://' + environment.solarHost + '/api/mumble/off'
+      'http://' + environment.solarHost + '/mumble/off'
     );
   }
 
   mumbleState() {
     // return this.http.get<string>(environment.solarURL + '/api/mumble');
-    return this.http.get('http://' + environment.solarHost + '/api/mumble', {
+    return this.http.get('http://' + environment.solarHost + '/mumble', {
       responseType: 'text',
     });
   }

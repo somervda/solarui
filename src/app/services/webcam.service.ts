@@ -10,13 +10,13 @@ export class WebcamService {
 
   webcamOn() {
     return this.http.get<string>(
-      'http://' + environment.solarHost + '/api/webcam/on'
+      'http://' + environment.solarHost + '/webcam/on'
     );
   }
   webcamOff() {
     // Not used?
     return this.http.get<string>(
-      'http://' + environment.solarHost + '/api/webcam/off'
+      'http://' + environment.solarHost + '/webcam/off'
     );
   }
 }

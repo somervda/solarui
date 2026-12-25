@@ -10,7 +10,7 @@ export class RigctlService {
 
   rigctl(operation: string) {
     return this.http.get(
-      'http://' + environment.solarHost + '/api/rigctl/' + operation,
+      'http://' + environment.solarHost + '/rigctl/' + operation,
       {
         responseType: 'text',
       }
