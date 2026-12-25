@@ -23,7 +23,7 @@ export class CacheService {
   getCache() {
     // Note: ios was not doing http gets unless the fully qualified URL was used
     return this.http.get<Cache>(
-      'http://' + environment.solarHost + '/cache'
+      'http://' + environment.solarHost + '/api/cache'
     );
   }
 
@@ -34,7 +34,7 @@ export class CacheService {
     return this.http.get<Cache>(
       'http://' +
         environment.solarHost +
-        '/cache/powerSaveLevel/' +
+        '/api/cache/powerSaveLevel/' +
         value.toString()
     );
   }
@@ -44,7 +44,7 @@ export class CacheService {
     return this.http.get<Cache>(
       'http://' +
         environment.solarHost +
-        '/cache/webcamExpiryMinutes/' +
+        '/api/cache/webcamExpiryMinutes/' +
         value.toString()
     );
   }
@@ -54,7 +54,7 @@ export class CacheService {
     return this.http.get<Cache>(
       'http://' +
         environment.solarHost +
-        '/cache/rigExpiryMinutes/' +
+        '/api/cache/rigExpiryMinutes/' +
         value.toString()
     );
   }
@@ -64,7 +64,7 @@ export class CacheService {
     return this.http.get<Cache>(
       'http://' +
         environment.solarHost +
-        '/cache/webcamRunAtNight/' +
+        '/api/cache/webcamRunAtNight/' +
         (value == false ? 'False' : 'True')
     );
   }
@@ -74,7 +74,7 @@ export class CacheService {
     return this.http.get<Cache>(
       'http://' +
         environment.solarHost +
-        '/cache/webcamTurnOffTime/' +
+        '/api/cache/webcamTurnOffTime/' +
         value
     );
   }
